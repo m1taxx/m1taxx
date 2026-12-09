@@ -51,6 +51,6 @@ First-year **Applied Mathematics** student at Taras Shevchenko National Universi
 
 ### 📫 Contact
 
-- **LinkedIn:** [linkedin.com/in/ТВОЙ_НИК](https://linkedin.com/in/михайло-пєхтєрєв)
+- **LinkedIn:** [linkedin.com/in/михайло-пєхтєрєв](https://linkedin.com/in/михайло-пєхтєрєв)
 - **Telegram:** [@m1taxx](https://t.me/m1taxx)
 - **Email:** pehterevmisa4@gmail.com
