@@ -27,6 +27,7 @@ I turn messy data into decisions: EDA, A/B testing, product metrics and clean da
 
 **BI, DevOps & Version Control**
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
@@ -43,6 +44,12 @@ I turn messy data into decisions: EDA, A/B testing, product metrics and clean da
 ---
 
 ## 📈 Featured Projects
+
+### 🍪 [Cookie Cats A/B Test](https://github.com/m1taxx/cookie-cats-ab-test)
+A/B test of a mobile game: does moving the first gate from level 30 to level 40 change player retention? (90K players) with an interactive Tableau dashboard.
+- **What I did:** Validated the experiment (Sample Ratio Mismatch, zero-round check), tested retention and engagement with z-tests, Mann-Whitney and bootstrap, applied Holm correction, and checked statistical power (MDE)
+- **Stack:** Python, pandas, SciPy, statsmodels, Tableau, Jupyter Notebook
+- **Key finding:** 7-day retention is 0.8 pp lower with the later gate (19.02% vs 18.20%), significant after Holm correction (p = 0.0047); day-1 retention and engagement show no significant difference. Recommendation: keep the gate at level 30
 
 ### 🛒 [Brazilian E-commerce Analytics](https://github.com/m1taxx/brazilian-ecommerce-analytics)
 End-to-end analysis of the Olist Brazilian E-Commerce dataset (~100K orders, 2016–2018, nine related tables) with an interactive four-page Power BI dashboard.
