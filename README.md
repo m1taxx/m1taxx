@@ -7,7 +7,7 @@ I'm interested in understanding user behavior, evaluating experiments and turnin
 I'm also exploring how artificial intelligence can automate repetitive analytical workflows while keeping calculations transparent, reproducible and independently verifiable.
 
 - 🎯 **Looking for:** Junior Data Analyst / Product Analyst roles, internships welcome
-- 🌱 **Currently learning:** Advanced SQL, analytics engineering and workflow automation
+- 🌱 **Currently learning:** Advanced SQL, product metrics, statistical experimentation and analytics automation
 - 🌍 **Languages:** Ukrainian, Russian, English (B1+)
 
 ---
@@ -57,6 +57,23 @@ I'm also exploring how artificial intelligence can automate repetitive analytica
 
 ## 📈 Featured Projects
 
+### 🍪 [Cookie Cats A/B Test](https://github.com/m1taxx/cookie-cats-ab-test)
+
+An A/B test investigating whether moving the first gate in a mobile game from level 30 to level 40 affects player retention and engagement. Based on 90K players, with an interactive Tableau dashboard.
+
+- **What I did:** Validated the experiment (Sample Ratio Mismatch, zero-round check), tested retention and engagement with z-tests, Mann-Whitney and bootstrap, applied Holm correction, and checked statistical power (MDE).
+- **Stack:** Python, pandas, SciPy, statsmodels, Tableau, Jupyter Notebook.
+- **Key finding:** 7-day retention is 0.8 pp lower with the later gate (19.02% vs 18.20%), significant after Holm correction (p = 0.0047). Day-1 retention and engagement show no significant difference.
+- **Recommendation:** Keep the first gate at level 30.
+
+### 🛒 [Brazilian E-commerce Analytics](https://github.com/m1taxx/brazilian-ecommerce-analytics)
+
+End-to-end analysis of the Olist Brazilian E-Commerce dataset (~100K orders, 2016–2018, nine related tables) with an interactive four-page Power BI dashboard.
+
+- **What I did:** Analyzed revenue by category over time, delivery performance and its relationship with review scores, repeat purchases, payment methods and seller revenue concentration.
+- **Stack:** Python, pandas, SQL (SQLite), Power BI, Jupyter Notebook.
+- **Key finding:** 6.8% of orders were delivered late, and late orders received an average review score of 2.27 compared to 4.29 for on-time orders.
+
 ### 🤖 [Autonomous Analytics Engineer (AAE)](https://github.com/m1taxx/autonomous-analytics-engineer)
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-7C3AED?style=flat)
@@ -72,29 +89,13 @@ An open-source platform designed to automate repetitive analytical workflows, fr
 
 > **AI development disclosure:** This project is being developed with extensive assistance from AI coding agents, including ChatGPT and Codex. My role focuses on defining the product vision, analytical requirements, workflow design, testing and evaluating generated results. AI agents assist with architecture, code implementation, debugging and documentation.
 
-### 🍪 [Cookie Cats A/B Test](https://github.com/m1taxx/cookie-cats-ab-test)
-
-A/B test of a mobile game: does moving the first gate from level 30 to level 40 change player retention? (90K players) with an interactive Tableau dashboard.
-
-- **What I did:** Validated the experiment (Sample Ratio Mismatch, zero-round check), tested retention and engagement with z-tests, Mann-Whitney and bootstrap, applied Holm correction, and checked statistical power (MDE)
-- **Stack:** Python, pandas, SciPy, statsmodels, Tableau, Jupyter Notebook
-- **Key finding:** 7-day retention is 0.8 pp lower with the later gate (19.02% vs 18.20%), significant after Holm correction (p = 0.0047). Day-1 retention and engagement show no significant difference. Recommendation: keep the gate at level 30.
-
-### 🛒 [Brazilian E-commerce Analytics](https://github.com/m1taxx/brazilian-ecommerce-analytics)
-
-End-to-end analysis of the Olist Brazilian E-Commerce dataset (~100K orders, 2016–2018, nine related tables) with an interactive four-page Power BI dashboard.
-
-- **What I did:** Analyzed revenue by category over time, delivery performance and its effect on review scores, repeat purchases, payment methods and seller revenue concentration
-- **Stack:** Python, pandas, SQL (SQLite), Power BI, Jupyter Notebook
-- **Key finding:** 6.8% of orders were delivered late, and late orders average a 2.27 review score vs 4.29 for on-time ones.
-
 ### ⚽ [International Football Analysis](https://github.com/m1taxx/international-football-analysis)
 
-Who ruled each era of international football, how big is the home advantage, and do penalties explain it?
+An exploratory analysis of international football performance across historical eras, investigating national team rankings, home advantage and the role of penalties.
 
-- **What I did:** Built Elo ratings per historical era to rank the strongest national teams, and compared home vs away scoring, including the role of penalties
-- **Stack:** Python, pandas, SQL (SQLite), Power BI, Jupyter Notebook
-- **Key finding:** Among 155 teams with 50+ home and 50+ away matches, only Barbados scores fewer goals at home than away.
+- **What I did:** Built Elo ratings per historical era to rank the strongest national teams and compared home vs away scoring, including the role of penalties.
+- **Stack:** Python, pandas, SQL (SQLite), Power BI, Jupyter Notebook.
+- **Key finding:** Among 155 teams with 50+ home and 50+ away matches, only Barbados scored fewer goals at home than away.
 
 ---
 
